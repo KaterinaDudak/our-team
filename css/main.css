@@ -1,0 +1,230 @@
+@font-face {
+  font-family: "Raleway";
+  src: url(../accets/fonts/Raleway-Regular.woff2) format("woff2"), url(../accets/fonts/Raleway-Regular.woff) format("woff");
+  font-weight: 400;
+  font-style: normal;
+}
+@font-face {
+  font-family: "Raleway";
+  src: url(../accets/fonts/Raleway-Medium.woff2) format("woff2"), url(../accets/fonts/Raleway-Medium.woff) format("woff");
+  font-weight: 500;
+  font-style: normal;
+}
+@font-face {
+  font-family: "Roboto";
+  src: url(../accets/fonts/Roboto-Black.woff2) format("woff2"), url(../accets/fonts/Roboto-Black.woff) format("woff");
+  font-weight: 900;
+  font-style: normal;
+}
+@font-face {
+  font-family: "Open Sans";
+  src: url(../accets/fonts/OpenSans-Bold.woff2) format("woff2"), url(../accets/fonts/OpenSans-Bold.woff) format("woff");
+  font-weight: 700;
+  font-style: normal;
+}
+* {
+  padding: 0;
+  margin: 0;
+  box-sizing: border-box;
+}
+
+html,
+body {
+  font-size: 14px;
+  background: #fff;
+  min-height: 100vh;
+  font-family: "Raleway", sans-serif;
+  color: #898f8f;
+}
+
+.container {
+  max-width: 1170px;
+  margin: 0 auto;
+}
+
+/*------ HEADER ------------*/
+.header {
+  padding-top: 121px;
+  width: 100%;
+  padding-bottom: 40px;
+  display: flex;
+  flex-direction: column;
+}
+.header__subtitle {
+  font-weight: 500;
+  font-size: 18px;
+  line-height: 1.33;
+  text-transform: uppercase;
+  text-align: center;
+  color: #898f8f;
+  margin-bottom: 15px;
+}
+.header__title {
+  font-weight: 900;
+  font-size: 60px;
+  line-height: 110%;
+  text-transform: uppercase;
+  text-align: center;
+  color: #FFCC00;
+  margin-bottom: 40px;
+}
+.header__span {
+  position: relative;
+  display: block;
+  text-align: center;
+  width: 460px;
+}
+.header__span::before, .header__span::after {
+  content: "";
+  position: absolute;
+  top: 50%;
+  width: 210px;
+  height: 1px;
+  background-color: #FFCC00;
+}
+.header__span::before {
+  left: 0;
+}
+.header__span::after {
+  right: 0;
+}
+.header__span-img {
+  width: 20px;
+  height: 20px;
+}
+
+/*---------- MAIN-------------*/
+.flex-wrapper {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+/*--------- LEFT SIDE----------*/
+.left-side {
+  flex-basis: 50%;
+  padding: 65px 80px;
+  border-right: 1px solid #FFCC00;
+}
+
+.square {
+  position: relative;
+  width: 430px;
+  height: 430px;
+  border: 1px solid #FFCC00;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+.square::before {
+  content: "";
+  position: absolute;
+  width: 100%;
+  height: 100%;
+  background-color: #fff;
+  transform: rotate(45deg);
+  z-index: 0;
+}
+.square__inner {
+  width: 400px;
+  height: 400px;
+  z-index: 3;
+}
+.square__inner-img {
+  object-fit: cover;
+  width: 100%;
+  height: 100%;
+  border: 1px solid #FFCC00;
+}
+
+/*--------INFO---------*/
+.info {
+  display: flex;
+  flex-direction: column;
+  flex-basis: 50%;
+  align-items: center;
+  justify-content: center;
+  padding: 70px;
+}
+.info__title {
+  font-family: "Roboto", sans-serif;
+  font-weight: 900;
+  font-size: 36px;
+  text-transform: capitalize;
+  color: #666;
+  margin-bottom: 30px;
+}
+.info__subtitle {
+  font-weight: 400;
+  font-size: 24px;
+  line-height: 150%;
+  text-transform: capitalize;
+  text-align: center;
+  color: #666;
+  margin: 30px 0;
+}
+.info__description {
+  font-weight: 500;
+  font-size: 14px;
+  line-height: 171%;
+  text-align: center;
+  color: #333;
+  margin-bottom: 20px;
+}
+
+.socials {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 5px;
+  margin-bottom: 50px;
+}
+.socials__item {
+  width: 30px;
+  height: 30px;
+  border: 2px solid #CCC;
+  border-radius: 50%;
+  padding: 8px 0;
+  text-align: center;
+}
+.socials__item:hover {
+  border-color: #FFCC00;
+}
+
+.span {
+  position: relative;
+  width: 20px;
+  height: 4px;
+  margin-bottom: 25px;
+  background-color: #FFCC00;
+}
+.span::before, .span::after {
+  content: "";
+  position: absolute;
+  top: 0;
+  width: 10px;
+  height: 4px;
+  background-color: #FFCC00;
+}
+.span::before {
+  left: -15px;
+}
+.span::after {
+  right: -15px;
+}
+
+.button {
+  font-family: "Open Sans", sans-serif;
+  font-weight: 700;
+  font-size: 14px;
+  line-height: 100%;
+  text-transform: uppercase;
+  text-align: center;
+  color: #666;
+  border: 1px solid #FFCC00;
+  padding: 5px 10px;
+}
+.button:hover {
+  cursor: pointer;
+  color: #4b4b4b;
+}/*# sourceMappingURL=main.css.map */
